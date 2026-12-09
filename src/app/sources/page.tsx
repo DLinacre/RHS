@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SOURCES } from '@/content';
+import { ALL_IMAGE_CREDITS } from '@/content/image-credits';
 
 export const metadata: Metadata = {
   title: 'Sources and research policy',
@@ -93,6 +94,45 @@ export default function SourcesPage() {
           </section>
         );
       })}
+
+      <section aria-labelledby="img-credits" style={{ marginTop: '1.5rem' }}>
+        <h2 id="img-credits" className="section-title">
+          Image credits and licences
+        </h2>
+        <p className="content">
+          Anatomical and clinical imagery on this site is either (a) original artwork created for
+          this project, or (b) reproduced below under the licence stated, stored locally on this
+          site (nothing is hotlinked; your visit is not shared with third-party image hosts).
+        </p>
+        <ul className="source-list content">
+          {ALL_IMAGE_CREDITS.map((c) => (
+            <li key={c.src} style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={c.src}
+                alt=""
+                width={72}
+                height={72}
+                loading="lazy"
+                decoding="async"
+                style={{ objectFit: 'contain', borderRadius: 'var(--radius-sm)', background: 'var(--surface-2)', flex: '0 0 auto' }}
+              />
+              <span>
+                <span className="source-org">{c.author}</span>
+                <a href={c.sourceUrl} target="_blank" rel="noopener noreferrer">
+                  {c.sourceLabel}
+                </a>
+                <div className="muted">
+                  Licence:{' '}
+                  <a href={c.licenseUrl} target="_blank" rel="noopener noreferrer">
+                    {c.licenseName}
+                  </a>
+                </div>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <div className="banner banner--info" style={{ marginTop: '1.5rem' }}>
         Found a problem with a link or a fact? The disclaimer page explains the limits of this

@@ -1,35 +1,63 @@
 import { Figure } from './Figure';
 import { ILLUSTRATIONS } from './static-figures';
+import { IMAGE_CREDITS, type ImageCreditId } from '@/content/image-credits';
 import type { IllustrationId } from '@/content/types';
 
+interface FigureMeta {
+  title: string;
+  caption: string;
+  kind: 'simplified' | 'detailed';
+  /** When set, a real licensed medical illustration is used instead of original SVG art. */
+  image?: { creditId: ImageCreditId; alt: string };
+}
+
 /**
- * Registry mapping a content `figure` id to its illustration, with the
+ * Registry mapping a content `figure` id to its artwork, with the
  * meaningful title, caption and detail level every figure must carry.
+ * Where a reliable, properly licensed medical illustration exists it is used;
+ * concepts with no such source (e.g. a visual metaphor for tinnitus) keep
+ * clearly-labelled original schematics.
  */
-const FIGURE_META: Record<IllustrationId, { title: string; caption: string; kind: 'simplified' | 'detailed' }> = {
+const FIGURE_META: Record<IllustrationId, FigureMeta> = {
   'ear-anatomy': {
-    title: 'The human ear, mapped',
+    title: 'Inside the ear – from canal to inner ear',
     caption:
-      'Outer ear, middle ear, inner ear and the hearing and balance nerves – and where the Ramsay Hunt virus wakes up. Select parts in the Anatomy explorer for simple and detailed explanations.',
-    kind: 'simplified',
+      'Blausen Medical’s labelled illustration of the outer, middle and inner ear: ear canal, eardrum, the ossicles (malleus, incus, stapes), oval and round windows, cochlea, vestibular system and auditory tube – the complete pathway Ramsay Hunt syndrome affects.',
+    kind: 'detailed',
+    image: {
+      creditId: 'middleEarBlausen',
+      alt: 'Labelled illustration of the right ear in three layers: the outer ear and ear canal; the middle ear with malleus, incus, stapes, oval and round windows and tympanic cavity; and the inner ear with the cochlea and vestibular system.',
+    },
   },
   'nerve-path': {
     title: 'The facial nerve and its neighbour',
     caption:
-      'Cranial nerve VII (facial) and cranial nerve VIII (vestibulocochlear) share the internal auditory canal. RHS most often injures the facial nerve at the geniculate ganglion; hearing and balance nerves may also be affected, but not in everyone.',
-    kind: 'simplified',
+      'Patrick J. Lynch’s illustration of cranial nerve VII from the pons, through the skull and across the face. The facial nerve shares its bony canal with the hearing and balance nerve (CN VIII) – inflammation in Ramsay Hunt syndrome can involve either or both. For the CN VII–CN VIII relationship see the nerve explorer.',
+    kind: 'detailed',
+    image: {
+      creditId: 'cn7Lynch',
+      alt: 'Illustration of a human head in side view showing the facial nerve leaving the brainstem, running through the skull base, and branching across the face into the muscles of facial expression, with the nearby trigeminal branches also visible.',
+    },
   },
   'hearing-pathway': {
     title: 'How sound becomes hearing',
     caption:
-      'Sound vibrations travel from air to eardrum to bones to cochlear fluid. Hair cells turn that into electrical signals the hearing nerve carries to the brain.',
-    kind: 'simplified',
+      'OpenStax’s diagram of the cochlea in three panels: frequency mapping along the basilar membrane, a longitudinal section showing the upper/middle/lower chambers with the organ of Corti and cochlear nerve, and a close-up of the hair cells and tectorial membrane.',
+    kind: 'detailed',
+    image: {
+      creditId: 'cochleaOpenStax',
+      alt: 'Three-panel OpenStax diagram. Panel A: cross-section of the cochlea coil with labelled frequency regions from 200 to 20,000 hertz. Panel B: longitudinal section with upper, middle and lower chambers, basilar membrane, organ of Corti and the cochlear nerve leaving through the skull. Panel C: magnified organ of Corti showing outer hair cells, stereocilia, tectorial and basilar membranes.',
+    },
   },
   'balance-system': {
     title: 'How the balance system works',
     caption:
-      'The semicircular canals sense rotation; the utricle and saccule sense straight-line movement and gravity. Both report through the vestibular nerve to the brainstem, which coordinates your eyes and posture.',
+      'OpenStax’s labelled illustration of the vestibular labyrinth: three semicircular canals sense rotation; the utricle and saccule sense gravity and straight-line movement. Their signals travel the vestibular branch of cranial nerve VIII to the brainstem.',
     kind: 'simplified',
+    image: {
+      creditId: 'vestibularOpenStax',
+      alt: 'Labelled illustration of the membranous vestibular labyrinth: three semicircular canals (posterior, superior, horizontal) arching above the vestibule, the utricle and saccule inside it, and the cochlea curling to one side.',
+    },
   },
   tinnitus: {
     title: 'Tinnitus – a visual metaphor',
@@ -71,7 +99,24 @@ const FIGURE_META: Record<IllustrationId, { title: string; caption: string; kind
 
 export function Illustration({ id }: { id: IllustrationId }) {
   const meta = FIGURE_META[id];
-  const Art = ILLUSTRATIONS[id];
+  if (meta.image) {
+    const c = IMAGE_CREDITS[meta.image.creditId];
+    return (
+      <Figure title={meta.title} caption={meta.caption} kind={meta.kind} credit={c}>
+        {/* Local file served from /public; static export, so no runtime optimisation. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={c.src}
+          width={c.width}
+          height={c.height}
+          alt={meta.image.alt}
+          loading="lazy"
+          decoding="async"
+        />
+      </Figure>
+    );
+  }
+  const Art = ILLUSTRATIONS[id as keyof typeof ILLUSTRATIONS];
   return (
     <Figure title={meta.title} caption={meta.caption} kind={meta.kind}>
       <Art />

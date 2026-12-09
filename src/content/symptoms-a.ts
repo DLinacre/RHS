@@ -10,6 +10,7 @@ const R = '2026-12-09';
 export const SYMPTOMS_A: Topic[] = [
   {
     slug: 'facial-paralysis',
+    figure: 'facial-movement',
     title: 'Facial paralysis',
     summary:
       'Complete or near-complete loss of movement on one side of the face – the hallmark sign of Ramsay Hunt syndrome.',
@@ -106,6 +107,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'facial-weakness',
+    figure: 'facial-movement',
     title: 'Facial weakness',
     summary:
       'Partial loss of movement – milder than full paralysis, but still able to affect eating, speaking, eye safety and confidence.',
@@ -188,6 +190,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'facial-nerve-damage',
+    figure: 'nerve-damage',
     title: 'Long-term facial nerve damage',
     summary:
       'When the nerve heals incompletely: lasting weakness, tightness, altered sensation or mis-wired movement.',
@@ -279,6 +282,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'synkinesis',
+    figure: 'synkinesis',
     title: 'Synkinesis and involuntary facial movements',
     summary:
       'When nerve regrowth links movements together – the eye closes when you smile, or the mouth moves when you blink.',
@@ -368,6 +372,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'hearing-loss',
+    figure: 'hearing-loss',
     title: 'Hearing loss',
     summary:
       'Reduced hearing in the affected ear, from muffled sound to near-total deafness – common in Ramsay Hunt syndrome.',
@@ -462,6 +467,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'single-sided-deafness',
+    figure: 'hearing-loss',
     title: 'Single-sided deafness',
     summary:
       'No usable hearing in one ear with normal hearing in the other – with knock-on effects for noise, groups and direction of sound.',
@@ -553,6 +559,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'tinnitus',
+    figure: 'tinnitus',
     title: 'Tinnitus',
     summary:
       'Ringing, buzzing, hissing or other sounds with no source outside – a common and often exhausting companion to hearing loss.',
@@ -649,6 +656,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'hyperacusis',
+    figure: 'hearing-loss',
     title: 'Hyperacusis and sound sensitivity',
     summary:
       'Normal or moderate sounds feel painfully loud – often because the ear’s protective reflex is offline.',
@@ -737,6 +745,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'vertigo',
+    figure: 'balance-system',
     title: 'Vertigo',
     summary:
       'The spinning sensation – sudden and severe when the balance system is hit by the inflammation.',
@@ -832,6 +841,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'dizziness',
+    figure: 'balance-system',
     title: 'Dizziness',
     summary:
       'A broader feeling of being unsteady, light-headed or off – distinct from true vertigo, with its own causes.',
@@ -921,6 +931,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'balance-difficulties',
+    figure: 'balance-system',
     title: 'Balance difficulties',
     summary:
       'Feeling unsteady when walking, turning or in the dark – a common lingering effect of inner ear involvement.',

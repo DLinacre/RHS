@@ -1,24 +1,85 @@
 import Link from 'next/link';
 import { StartMenu } from '@/components/StartMenu';
 import { SYMPTOMS, URGENT } from '@/content';
+import {
+  ArtEar,
+  ArtNerve,
+  ArtSymptoms,
+  ArtLongTerm,
+  ArtEveryday,
+  ArtFamily,
+  ArtAppointment,
+  ArtBenefits,
+} from '@/components/EntryArt';
+
+const ENTRY_POINTS = [
+  {
+    href: '/anatomy',
+    title: 'What happened in my ear?',
+    text: 'Explore an interactive map of the outer, middle and inner ear.',
+    Art: ArtEar,
+  },
+  {
+    href: '/anatomy/nerves',
+    title: 'Understand my nerves',
+    text: 'Follow the facial and hearing nerves – and why symptoms happen.',
+    Art: ArtNerve,
+  },
+  {
+    href: '/symptoms',
+    title: 'Explore my symptoms',
+    text: 'Hearing, tinnitus, balance, face, taste, pain, energy and mood.',
+    Art: ArtSymptoms,
+  },
+  {
+    href: '/living',
+    title: 'Long-term effects',
+    text: 'Practical guides: hearing loss, tinnitus, fatigue, pain and more.',
+    Art: ArtLongTerm,
+  },
+  {
+    href: '/day-in-life',
+    title: 'Manage everyday life',
+    text: 'Real situations and the hidden effort behind each one.',
+    Art: ArtEveryday,
+  },
+  {
+    href: '/family',
+    title: 'Help my family understand',
+    text: 'Plain explanations and support for partners, carers and children.',
+    Art: ArtFamily,
+  },
+  {
+    href: '/tools/appointments',
+    title: 'Prepare for appointments',
+    text: 'Build a checklist and a printable one-page summary for your GP.',
+    Art: ArtAppointment,
+  },
+  {
+    href: '/benefits',
+    title: 'Benefits and support',
+    text: 'PIP, ADP, Universal Credit, fit notes and workplace rights.',
+    Art: ArtBenefits,
+  },
+] as const;
 
 export default function HomePage() {
   return (
     <>
       <section className="hero">
         <div className="wrap">
-          <h1>Ramsay Hunt syndrome, explained and supported</h1>
+          <h1>Ramsay Hunt syndrome affects more than your face</h1>
           <p className="hero__lead">
-            Whether you were diagnosed yesterday or you have been living with the effects for
-            years, this hub helps you understand what happened, manage everyday difficulties and
-            get your needs across – to doctors, to employers and to the people around you.
+            It can also affect your <strong>hearing, balance, nerves and everyday life</strong>.
+            This free hub explains what happened in your ear, what to expect, and how to live
+            well with the effects – in plain English, with illustrations, at your own pace.
           </p>
           <div className="btn-row">
-            <a className="btn" href="#start">
-              Start with a question
-            </a>
-            <Link className="btn btn--secondary" href="/urgent">
-              When to get urgent help
+            <Link className="btn" href="/anatomy">
+              Explore my ear interactively
+            </Link>
+            <Link className="btn btn--secondary" href="/recovery">
+              See the recovery timeline
             </Link>
           </div>
         </div>
@@ -31,6 +92,21 @@ export default function HomePage() {
           pain or vision change need same-day help.{' '}
           <Link href="/urgent">See all warning signs</Link>.
         </div>
+
+        <section aria-labelledby="entries-heading" style={{ marginBottom: '2rem' }}>
+          <h2 id="entries-heading" className="section-title">
+            Start where you are
+          </h2>
+          <div className="entry-grid">
+            {ENTRY_POINTS.map(({ href, title, text, Art }) => (
+              <Link key={href} href={href} className="entry-card">
+                <Art />
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
 
         <section id="start" aria-labelledby="start-heading" style={{ scrollMarginTop: '5rem' }}>
           <h2 id="start-heading" className="section-title">

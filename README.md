@@ -1,5 +1,13 @@
 # Ramsay Hunt – The Understanding Hub
 
+> **Version 2.0** adds original medical illustrations throughout the site, two interactive
+> anatomy explorers (`/anatomy`, `/anatomy/nerves`), an interactive "A day living with Ramsay
+> Hunt syndrome" (`/day-in-life`), a stage-by-stage recovery timeline (`/recovery`), illustrated
+> entry points on the redesigned homepage, and illustrations wired into knowledge and symptom
+> topics. All artwork is original, simplified for education, labelled as such, and each figure
+> states whether it is simplified or detailed anatomy. Interactive diagrams are fully
+> keyboard-operable with the same information available as text.
+
 An accessible, interactive patient-support website and installable **Progressive Web App (PWA)** for people affected by **Ramsay Hunt Syndrome (RHS)** — and for the families, carers and healthcare supporters around them.
 
 > **Not medical advice.** This site provides general educational information. It does not replace a professional medical assessment, diagnosis or treatment plan. Always speak to a qualified healthcare professional about your own situation, and never delay urgent medical care because of something you read here.

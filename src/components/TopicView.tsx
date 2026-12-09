@@ -7,6 +7,7 @@ import { ContentRenderer, blocksToText } from './ContentRenderer';
 import { ReadingLevelControl } from './ReadingLevelControl';
 import { ReadAloud } from './ReadAloud';
 import { RelatedLinks } from './RelatedLinks';
+import { Illustration } from './illustrations/Illustration';
 
 function blocksForLevel(topic: Topic, level: ReadingLevel): Block[] {
   if (level === 'quick') return topic.quick;
@@ -40,6 +41,7 @@ export function TopicView({ topic, initialLevel = 'plain' }: Props) {
           explanation, or <strong>More detail</strong> for the science.
         </p>
       )}
+      {topic.figure ? <Illustration id={topic.figure} /> : null}
       <ContentRenderer blocks={blocks} />
 
       <section aria-labelledby={`sources-${topic.slug}`} style={{ marginTop: '2rem' }}>

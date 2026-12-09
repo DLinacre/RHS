@@ -88,6 +88,10 @@ export const STATIC_PAGES: Record<string, { url: string; title: string }> = {
   benefits: { url: '/benefits', title: 'UK benefits and support' },
   family: { url: '/family', title: 'Family and carers' },
   'tools-hub': { url: '/tools', title: 'Personal health tools' },
+  anatomy: { url: '/anatomy', title: 'Interactive ear explorer' },
+  'nerve-anatomy': { url: '/anatomy/nerves', title: 'Facial and hearing nerves, explained' },
+  'day-in-life': { url: '/day-in-life', title: 'A day living with Ramsay Hunt syndrome' },
+  'recovery': { url: '/recovery', title: 'Recovery timeline, stage by stage' },
 };
 
 export interface ResolvedRef {
@@ -173,6 +177,10 @@ export const SEARCH_INDEX: SearchDoc[] = [
   makeDoc('Family, carers and children', '/family', 'page', 'Supporting someone with Ramsay Hunt syndrome.', ['family', 'carer', 'children', 'friends']),
   makeDoc('When to get urgent medical help', '/urgent', 'page', URGENT.summary, URGENT.keywords),
   makeDoc('Personal health tools', '/tools', 'page', 'Symptom tracker, reports and appointment preparation.', ['tools', 'tracker', 'reports', 'appointment']),
+  makeDoc('Interactive ear explorer', '/anatomy', 'page', 'Explore the outer, middle and inner ear – with simple and detailed explanations.', ['anatomy', 'ear', 'explore', 'diagram', 'interactive ear anatomy']),
+  makeDoc('Facial and hearing nerves, explained', '/anatomy/nerves', 'page', 'How the facial nerve (CN VII) and hearing nerve (CN VIII) run from the brain to the face.', ['anatomy', 'nerve', 'facial nerve', 'cranial nerve', 'geniculate', 'cn vii', 'cn viii']),
+  makeDoc('A day living with Ramsay Hunt syndrome', '/day-in-life', 'page', 'Ten everyday situations and the hidden effort behind each.', ['day', 'daily life', 'everyday', 'hidden effort', 'normal life']),
+  makeDoc('Recovery timeline, stage by stage', '/recovery', 'page', 'From the virus waking up through treatment, rehabilitation and long-term management.', ['recovery', 'timeline', 'stages', 'getting better', 'prognosis']),
   makeDoc('Symptom tracker', '/tools/tracker', 'page', 'Record daily symptoms on your device.', ['tracker', 'diary', 'record symptoms']),
   makeDoc('Report generator', '/tools/reports', 'page', 'Create documents from your own information.', ['reports', 'letters', 'summary']),
   makeDoc('Appointment preparation', '/tools/appointments', 'page', 'Build a checklist and printable summary.', ['appointment', 'checklist', 'prepare']),

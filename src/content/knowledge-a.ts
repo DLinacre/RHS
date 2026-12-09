@@ -9,6 +9,7 @@ const R = '2026-12-09';
 export const KNOWLEDGE_A: Topic[] = [
   {
     slug: 'what-is-ramsay-hunt-syndrome',
+    figure: 'ear-anatomy',
     title: 'What is Ramsay Hunt syndrome?',
     summary:
       'A rare complication of the chickenpox virus reactivating near the facial nerve, causing ear pain, blisters and facial weakness on one side.',
@@ -107,6 +108,7 @@ export const KNOWLEDGE_A: Topic[] = [
   },
   {
     slug: 'how-the-virus-reactivates',
+    figure: 'nerve-path',
     title: 'How the virus reactivates',
     summary:
       'After chickenpox, the varicella-zoster virus stays dormant in nerve tissue. Later it can reactivate as shingles – and near the facial nerve, as Ramsay Hunt syndrome.',
@@ -177,6 +179,7 @@ export const KNOWLEDGE_A: Topic[] = [
   },
   {
     slug: 'the-facial-nerve',
+    figure: 'nerve-path',
     title: 'The facial nerve: what it does and why it matters',
     summary:
       'The facial nerve controls facial expression, taste, tears and a protective muscle in the ear. Understanding it explains most Ramsay Hunt symptoms.',
@@ -253,6 +256,7 @@ export const KNOWLEDGE_A: Topic[] = [
   },
   {
     slug: 'hearing-and-balance',
+    figure: 'hearing-pathway',
     title: 'Why hearing and balance get affected',
     summary:
       'The hearing and balance nerves run beside the facial nerve, so inflammation there can cause hearing loss, tinnitus, vertigo and unsteadiness.',
@@ -329,6 +333,7 @@ export const KNOWLEDGE_A: Topic[] = [
   },
   {
     slug: 'rhs-vs-bells-palsy',
+    figure: 'nerve-path',
     title: 'Ramsay Hunt syndrome vs Bell’s palsy',
     summary:
       'Both weaken one side of the face. The key differences are blisters and ear pain, the likely outlook, and treatment considerations.',
@@ -400,6 +405,7 @@ export const KNOWLEDGE_A: Topic[] = [
   },
   {
     slug: 'early-signs',
+    figure: 'ear-anatomy',
     title: 'Early symptoms and what to look for',
     summary:
       'Ear pain and blisters, sudden facial weakness, hearing changes, dizziness and taste disturbance are the classic early signs.',

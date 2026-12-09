@@ -1,0 +1,51 @@
+{
+  "name": "Ramsay Hunt – The Understanding Hub",
+  "short_name": "RHS Hub",
+  "description": "Accessible information and personal tools for people affected by Ramsay Hunt syndrome, their families and carers.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f8f9",
+  "theme_color": "#f5f8f9",
+  "lang": "en-GB",
+  "categories": ["health", "medical", "education"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Symptom tracker",
+      "url": "/tools/tracker",
+      "description": "Record how today is going"
+    },
+    {
+      "name": "Urgent help",
+      "url": "/urgent",
+      "description": "When to get urgent medical help"
+    },
+    {
+      "name": "Search",
+      "url": "/search",
+      "description": "Search this site"
+    }
+  ]
+}

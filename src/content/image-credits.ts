@@ -117,6 +117,16 @@ export const IMAGE_CREDITS = {
     licenseName: 'Creative Commons Attribution 2.0 (CC BY 2.0)',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
   },
+  ldlSheldrake: {
+    src: '/images/medical/ldl-audiogram-hyperacusis.jpg',
+    width: 386,
+    height: 325,
+    author: 'Jacqueline Sheldrake; Peter U. Diehl; Roland Schaette',
+    sourceLabel: "Loudness discomfort levels (LDLs): group data of hyperacusis patients – ‘Audiometric Characteristics of Hyperacusis Patients’, Frontiers in Neurology 2015, 6:105",
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:LDL-Audiogram.jpg',
+    licenseName: 'Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) – source article is CC BY 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  },
   cochleaCrosssection: {
     src: '/images/medical/cochlea-crosssection.png',
     width: 960,

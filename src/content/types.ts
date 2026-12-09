@@ -23,6 +23,7 @@ export type IllustrationId =
   | 'eye-closure'
   | 'synkinesis'
   | 'nerve-damage'
+  | 'hyperacusis-ldl'
   | 'ramsay-hunt-signs';
 
 /** A piece of health information available at three reading depths. */

@@ -656,7 +656,7 @@ export const SYMPTOMS_A: Topic[] = [
   },
   {
     slug: 'hyperacusis',
-    figure: 'hearing-loss',
+    figure: 'hyperacusis-ldl',
     title: 'Hyperacusis and sound sensitivity',
     summary:
       'Normal or moderate sounds feel painfully loud – often because the ear’s protective reflex is offline.',

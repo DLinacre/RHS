@@ -53,7 +53,7 @@ const FIGURE_META: Record<IllustrationId, FigureMeta> = {
     title: 'How the balance system works',
     caption:
       'OpenStax’s labelled illustration of the vestibular labyrinth: three semicircular canals sense rotation; the utricle and saccule sense gravity and straight-line movement. Their signals travel the vestibular branch of cranial nerve VIII to the brainstem.',
-    kind: 'simplified',
+    kind: 'detailed',
     image: {
       creditId: 'vestibularOpenStax',
       alt: 'Labelled illustration of the membranous vestibular labyrinth: three semicircular canals (posterior, superior, horizontal) arching above the vestibule, the utricle and saccule inside it, and the cochlea curling to one side.',
@@ -101,6 +101,16 @@ const FIGURE_META: Record<IllustrationId, FigureMeta> = {
     image: {
       creditId: 'ramsayHuntSigns',
       alt: 'Two illustrations side by side. Left: close-up of a human outer ear showing clustered red blisters in the hollow (concha) of the ear. Right: a person’s face with one-sided weakness – a smooth forehead, a partially closed eye and a drooping corner of the mouth on one side.',
+    },
+  },
+  'hyperacusis-ldl': {
+    title: 'What loudness discomfort testing shows',
+    caption:
+      'Real group data, not a cartoon. Sheldrake, Diehl and Schaette (Frontiers in Neurology 2015, 6:105; 381 hyperacusis patients without hearing loss): the upper line is the group’s average hearing thresholds (near-normal); the long grey lower line is their average loudness discomfort levels (~85 dB HL, roughly 20 dB below a normal-hearing reference); the short black lower line near the bottom is that reference group’s LDLs (0.5–4 kHz only). Loudness discomfort levels are much lower than normal even when hearing thresholds are not – the core audiological finding in hyperacusis. This is group data: your own LDLs can only be measured with you.',
+    kind: 'detailed',
+    image: {
+      creditId: 'ldlSheldrake',
+      alt: 'Line chart of level in dB HL (0 at top, 120 at bottom) against frequency 0.125 to 8 kHz. Upper line, near 0–15 dB HL: the group’s average hearing thresholds. Middle grey line, around 75–90 dB HL with error bars, across all frequencies: the hyperacusis group’s loudness discomfort levels. Short black x-marked segment near 100–105 dB HL between 0.5 and 4 kHz: the normal-hearing reference group’s loudness discomfort levels.',
     },
   },
   'nerve-damage': {

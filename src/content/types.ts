@@ -22,7 +22,8 @@ export type IllustrationId =
   | 'facial-movement'
   | 'eye-closure'
   | 'synkinesis'
-  | 'nerve-damage';
+  | 'nerve-damage'
+  | 'ramsay-hunt-signs';
 
 /** A piece of health information available at three reading depths. */
 export interface Topic {

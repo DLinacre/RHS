@@ -585,6 +585,7 @@ export const SYMPTOMS_B: Topic[] = [
         ],
       },
       { t: 'everyday', text: 'Pacing in practice: plan the day with activity and rest before you start (not “stop when I crash”), split tasks (sit down for some of them), keep a rough weekly balance, and treat a bad day as information rather than failure. The 3-day “boom and bust” pattern is the main thing to avoid.' },
+      { t: 'note', text: 'Reading this on a low-energy day? Tap “Focus view” at the very top of any article – it hides figures and related links and enlarges prose so reading itself costs less energy. Your choice is remembered on this device.' },
       { t: 'h3', text: '5. What support or treatment may help' },
       {
         t: 'ul',

@@ -89,6 +89,16 @@ const FIGURE_META: Record<IllustrationId, FigureMeta> = {
       'When damaged fibres regrow to neighbouring targets, a smile can also trigger eye closure or mouth tightening. This is common after more severe nerve injury – guided facial exercises (and sometimes other treatments) can help.',
     kind: 'simplified',
   },
+  'ramsay-hunt-signs': {
+    title: 'What Ramsay Hunt syndrome looks like',
+    caption:
+      'Worme et al.’s illustrated summary of Ramsay Hunt syndrome type II: clustered blisters (vesicles) in the outer ear, and one-sided facial weakness with a drooping forehead, eye and mouth. Real presentations vary and not every feature appears in every person – this is a teaching illustration, not a photo of your ear.',
+    kind: 'detailed',
+    image: {
+      creditId: 'ramsayHuntSigns',
+      alt: 'Two illustrations side by side. Left: close-up of a human outer ear showing clustered red blisters in the hollow (concha) of the ear. Right: a person’s face with one-sided weakness – a smooth forehead, a partially closed eye and a drooping corner of the mouth on one side.',
+    },
+  },
   'nerve-damage': {
     title: 'Inside a healing nerve',
     caption:

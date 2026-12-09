@@ -30,6 +30,19 @@ describe('illustration registry', () => {
     expect(screen.getByText(/Visual metaphor only/i)).toBeInTheDocument();
     expect(screen.getByText('Simplified illustration')).toBeInTheDocument();
   });
+
+  it('image-backed figures render a local <img> with meaningful alt and a licence credit', () => {
+    for (const id of ['ear-anatomy', 'nerve-path', 'hearing-pathway', 'balance-system'] as const) {
+      const { container, unmount } = render(<Illustration id={id} />);
+      const img = container.querySelector('img');
+      expect(img, `figure ${id} should render an img`).toBeTruthy();
+      expect(img?.getAttribute('src')).toMatch(/^\/images\/medical\//);
+      expect((img?.getAttribute('alt') ?? '').length).toBeGreaterThan(40);
+      expect(container.textContent).toMatch(/Image:/);
+      expect(container.textContent).toMatch(/CC BY|Free-use licence|public domain|ShareAlike/i);
+      unmount();
+    }
+  });
 });
 
 describe('anatomy content', () => {

@@ -1,8 +1,8 @@
 {
   "name": "ramsay-hunt-understanding-hub",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
-  "description": "Ramsay Hunt Syndrome – The Understanding Hub: an accessible patient-support website and PWA.",
+  "description": "Ramsay Hunt Syndrome \u2013 The Understanding Hub: an accessible patient-support website and PWA.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

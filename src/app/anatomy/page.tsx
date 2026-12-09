@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getSources } from '@/content';
+import { IMAGE_CREDITS } from '@/content/image-credits';
 import { EarExplorer } from '@/components/EarExplorer';
+import { Figure } from '@/components/illustrations/Figure';
 
 export const metadata: Metadata = {
   title: 'Interactive ear explorer',
@@ -23,6 +25,67 @@ export default function AnatomyPage() {
       </p>
 
       <EarExplorer />
+
+      <section aria-labelledby="ref-plates" style={{ marginTop: '1.5rem' }}>
+        <h2 id="ref-plates" className="section-title">
+          Real anatomy references
+        </h2>
+        <p className="content muted">
+          The interactive diagram above is a simplified teaching map. These reference
+          illustrations are the real thing – anatomically detailed, properly licensed, and
+          credited on the <Link href="/sources">sources page</Link>.
+        </p>
+        <div className="grid grid-3">
+          <Figure
+            title="The inner ear, labelled"
+            caption="The semicircular canals (anterior, lateral, posterior), utricle, saccule, vestibule, cochlea and the vestibulocochlear nerve – exactly the structures Ramsay Hunt syndrome can inflame."
+            kind="detailed"
+            credit={IMAGE_CREDITS.innerEarBlausen}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={IMAGE_CREDITS.innerEarBlausen.src}
+              width={IMAGE_CREDITS.innerEarBlausen.width}
+              height={IMAGE_CREDITS.innerEarBlausen.height}
+              alt="Detailed labelled illustration of the inner ear: semicircular ducts looping above the utricle and saccule, the vestibule, the spiralled cochlea with its vestibular, cochlear and tympanic ducts, and the vestibulocochlear nerve entering to the right."
+              loading="lazy"
+              decoding="async"
+            />
+          </Figure>
+          <Figure
+            title="The bony labyrinth from above"
+            caption="A 1918 public-domain engraving: the cochlea and vestibule seen from above after the roof of the inner ear is removed, showing the spiral turns, lateral semicircular canal and internal acoustic meatus – where the hearing and facial nerves enter the skull."
+            kind="detailed"
+            credit={IMAGE_CREDITS.gray923}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={IMAGE_CREDITS.gray923.src}
+              width={IMAGE_CREDITS.gray923.width}
+              height={IMAGE_CREDITS.gray923.height}
+              alt="Gray's Anatomy engraving of the bony cochlea and vestibule from above: two and a half spiral turns of the cochlea, the vestibular fenestra, vestibule with utricular and saccular fossae, the lateral semicircular canal, and the internal acoustic meatus."
+              loading="lazy"
+              decoding="async"
+            />
+          </Figure>
+          <Figure
+            title="Inside the cochlea"
+            caption="A colour cross-section of one cochlear turn: scala vestibuli and scala tympani (perilymph) around the scala media (endolymph), with the organ of Corti sitting on the basilar membrane beneath the tectorial membrane."
+            kind="detailed"
+            credit={IMAGE_CREDITS.cochleaCrosssection}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={IMAGE_CREDITS.cochleaCrosssection.src}
+              width={IMAGE_CREDITS.cochleaCrosssection.width}
+              height={IMAGE_CREDITS.cochleaCrosssection.height}
+              alt="Colour diagram of a cochlear cross-section: scala vestibuli and scala tympani in blue, scala media in green, the organ of Corti in pink with inner and outer hair cells, the tectorial membrane in red above it, the basilar membrane below, the striae vascularis to the side, and cochlear nerve fibres leaving to the left."
+              loading="lazy"
+              decoding="async"
+            />
+          </Figure>
+        </div>
+      </section>
 
       <div className="banner banner--info" style={{ marginTop: '1.5rem' }}>
         Next step: see how the <Link href="/anatomy/nerves">facial and hearing nerves</Link> run

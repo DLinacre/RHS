@@ -1,12 +1,17 @@
 # Ramsay Hunt – The Understanding Hub
 
-> **Version 2.0** adds original medical illustrations throughout the site, two interactive
-> anatomy explorers (`/anatomy`, `/anatomy/nerves`), an interactive "A day living with Ramsay
-> Hunt syndrome" (`/day-in-life`), a stage-by-stage recovery timeline (`/recovery`), illustrated
-> entry points on the redesigned homepage, and illustrations wired into knowledge and symptom
-> topics. All artwork is original, simplified for education, labelled as such, and each figure
-> states whether it is simplified or detailed anatomy. Interactive diagrams are fully
-> keyboard-operable with the same information available as text.
+> **Version 2.0** adds two interactive anatomy explorers (`/anatomy`, `/anatomy/nerves`), an
+> interactive "A day living with Ramsay Hunt syndrome" (`/day-in-life`), a stage-by-stage
+> recovery timeline (`/recovery`), illustrated entry points on the redesigned homepage, and
+> figures wired into knowledge and symptom topics. **Version 2.1** replaces the hand-drawn
+> placeholder figures with properly licensed medical illustrations where reliable ones exist
+> (Blausen Medical 2014 – free use with attribution; OpenStax Biology 2e – CC BY 4.0; Gray's
+> Anatomy 1918 – public domain; Patrick J. Lynch / Yale – CC BY 2.5; Fred the Oyster –
+> CC BY-SA 3.0). All images are stored locally under `/public/images/medical` (no hotlinking),
+> carry meaningful alt text and a visible credit under each figure, and are catalogued on
+> `/sources`. Interactive SVG explorers remain for the tap-to-explore anatomy experiences, now
+> accompanied by real reference plates on `/anatomy` and `/anatomy/nerves`; figures state
+> whether they are simplified or detailed anatomy.
 
 An accessible, interactive patient-support website and installable **Progressive Web App (PWA)** for people affected by **Ramsay Hunt Syndrome (RHS)** — and for the families, carers and healthcare supporters around them.
 

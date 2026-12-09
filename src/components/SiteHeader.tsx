@@ -12,6 +12,7 @@ const NAV = [
   { href: '/living', label: 'Living with it' },
   { href: '/benefits', label: 'Benefits' },
   { href: '/family', label: 'Family & carers' },
+  { href: '/support', label: 'Get support' },
   { href: '/tools', label: 'Tools' },
 ];
 

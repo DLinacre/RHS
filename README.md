@@ -17,7 +17,11 @@
 > very tired days, persisted locally on the device; precaches the medical illustrations so
 > figures work offline; and adds a GitHub Actions CI workflow that runs typecheck, tests,
 > build and the internal-link check on every push and pull request, plus `npm run verify` to
-> run the same suite locally.
+> run the same suite locally. **Version 2.3** adds a dedicated **Get support** page (`/support`):
+> crisis lines (Samaritans, NHS 111 option 2, SHOUT), the charities worth ringing (Facial Palsy
+> UK, RNID, Tinnitus UK, Changing Faces), work and money rights (Citizens Advice, ACAS, Access
+> to Work), carer support, local service finder (Hub of Hope) and a "still lost? one thing to
+> do" plan – plus catalogue entries for all of these in `/sources`, and a homepage card.
 
 An accessible, interactive patient-support website and installable **Progressive Web App (PWA)** for people affected by **Ramsay Hunt Syndrome (RHS)** — and for the families, carers and healthcare supporters around them.
 

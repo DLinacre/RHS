@@ -230,6 +230,7 @@ export const LONGTERM_B: Guide[] = [
   },
   {
     slug: 'living-with-facial-weakness',
+    figure: 'facial-movement',
     title: 'Living with facial weakness day to day',
     summary: 'Eating, speaking, shaving, expressions and the emotional side of an asymmetric face.',
     category: 'face',

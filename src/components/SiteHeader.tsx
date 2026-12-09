@@ -7,6 +7,7 @@ import { useSettings } from './Providers';
 
 const NAV = [
   { href: '/knowledge', label: 'Knowledge centre' },
+  { href: '/anatomy', label: 'Anatomy' },
   { href: '/symptoms', label: 'Symptoms' },
   { href: '/living', label: 'Living with it' },
   { href: '/benefits', label: 'Benefits' },

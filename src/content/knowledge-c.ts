@@ -6,6 +6,7 @@ const R = '2026-12-09';
 export const KNOWLEDGE_C: Topic[] = [
   {
     slug: 'hearing-treatment-rehab',
+    figure: 'hearing-pathway',
     title: 'Hearing treatment and rehabilitation',
     summary:
       'Some hearing loss recovers, some does not. Testing, monitoring and – where needed – hearing devices and retraining are the pathway.',
@@ -80,6 +81,7 @@ export const KNOWLEDGE_C: Topic[] = [
   },
   {
     slug: 'facial-rehabilitation',
+    figure: 'facial-movement',
     title: 'Facial rehabilitation and synkinesis',
     summary:
       'Targeted exercises, specialist physiotherapy and sometimes injections help the face heal as well as it can – and manage unwanted movements.',
@@ -147,6 +149,7 @@ export const KNOWLEDGE_C: Topic[] = [
   },
   {
     slug: 'recovery-timeline',
+    figure: 'nerve-damage',
     title: 'Recovery: what the timeline looks like',
     summary:
       'Improvement usually begins within weeks and continues over months. Some changes continue for a year or more; some problems remain long-term.',
@@ -281,6 +284,7 @@ export const KNOWLEDGE_C: Topic[] = [
   },
   {
     slug: 'why-symptoms-persist',
+    figure: 'nerve-damage',
     title: 'Why symptoms can persist',
     summary:
       'Incomplete nerve regeneration, mis-wired regrowth, central adaptation and sensitised pain pathways all explain why problems continue.',

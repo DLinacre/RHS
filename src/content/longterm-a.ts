@@ -174,6 +174,7 @@ export const LONGTERM_A: Guide[] = [
   },
   {
     slug: 'understanding-hearing-aids',
+    figure: 'hearing-pathway',
     title: 'Understanding hearing aids',
     summary: 'What hearing aids do, what they cannot do, and how to get the most from them.',
     category: 'hearing',
@@ -237,6 +238,7 @@ export const LONGTERM_A: Guide[] = [
   },
   {
     slug: 'hearing-rehabilitation',
+    figure: 'hearing-pathway',
     title: 'Hearing rehabilitation',
     summary: 'Retraining the brain to use what hearing remains – classes, practice and assistive tech.',
     category: 'hearing',
@@ -464,6 +466,7 @@ export const LONGTERM_A: Guide[] = [
   },
   {
     slug: 'vestibular-rehabilitation-exercises',
+    figure: 'balance-system',
     title: 'Retraining your balance',
     summary: 'What vestibular exercises involve, how to do them safely, and when to get guidance.',
     category: 'balance',

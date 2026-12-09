@@ -9,7 +9,7 @@
  *  - Personal tool data lives in localStorage and is never cached here.
  */
 
-const VERSION = 'rhs-v1';
+const VERSION = 'rhs-v2';
 const PRECACHE = [
   '/',
   '/urgent',
@@ -20,6 +20,10 @@ const PRECACHE = [
   '/family',
   '/tools',
   '/search',
+  '/anatomy',
+  '/anatomy/nerves',
+  '/day-in-life',
+  '/recovery',
   '/manifest.webmanifest',
 ];
 

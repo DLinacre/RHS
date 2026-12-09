@@ -9,6 +9,7 @@ const R = '2026-12-09';
 export const SYMPTOMS_B: Topic[] = [
   {
     slug: 'facial-nerve-pain',
+    figure: 'nerve-damage',
     title: 'Facial nerve pain',
     summary:
       'Burning, shooting or aching pain in the face or ear during and after the illness – nerve pain with its own treatment pathway.',
@@ -99,6 +100,7 @@ export const SYMPTOMS_B: Topic[] = [
   },
   {
     slug: 'other-nerve-pain',
+    figure: 'nerve-damage',
     title: 'Other nerve-related pain',
     summary:
       'Headache, neck pain, scalp sensitivity or aching elsewhere can overlap with recovery – and sometimes have separate causes.',
@@ -271,6 +273,7 @@ export const SYMPTOMS_B: Topic[] = [
   },
   {
     slug: 'dry-eyes',
+    figure: 'eye-closure',
     title: 'Dry eyes',
     summary:
       'Gritty, sore or burning eyes from reduced tearing and incomplete closure – a direct and manageable consequence.',
@@ -359,6 +362,7 @@ export const SYMPTOMS_B: Topic[] = [
   },
   {
     slug: 'difficulty-blinking',
+    figure: 'eye-closure',
     title: 'Difficulty blinking or closing the eye',
     summary:
       'When the eyelid will not close fully, the eye loses its protection – the most important symptom to manage correctly.',

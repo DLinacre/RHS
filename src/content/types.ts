@@ -12,11 +12,25 @@ export type Block =
   | { t: 'urgent'; text: string }
   | { t: 'quote'; text: string };
 
+export type IllustrationId =
+  | 'ear-anatomy'
+  | 'nerve-path'
+  | 'hearing-pathway'
+  | 'balance-system'
+  | 'tinnitus'
+  | 'hearing-loss'
+  | 'facial-movement'
+  | 'eye-closure'
+  | 'synkinesis'
+  | 'nerve-damage';
+
 /** A piece of health information available at three reading depths. */
 export interface Topic {
   slug: string;
   title: string;
   summary: string;
+  /** Optional original illustration shown at the top of the topic. */
+  figure?: IllustrationId;
   /** Extra words people might search for. */
   keywords: string[];
   /** Source ids from the sources registry reviewed for this topic. */

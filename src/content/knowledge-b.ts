@@ -307,6 +307,7 @@ export const KNOWLEDGE_B: Topic[] = [
   },
   {
     slug: 'eye-care',
+    figure: 'eye-closure',
     title: 'Protecting your eye',
     summary:
       'When the face cannot close properly or tears dry up, the cornea can be injured. Eye protection is the single most important self-care step.',

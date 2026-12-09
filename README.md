@@ -1,6 +1,6 @@
 # Ramsay Hunt – The Understanding Hub
 
-> **Version 2.0** adds two interactive anatomy explorers (`/anatomy`, `/anatomy/nerves`), an
+> **Version 2.4** adds two more licensed figures: Patrick J. Lynch / Yale CC BY 2.5 medical illustration of one-sided facial paralysis (`facial-movement`, replacing the hand-drawn approximation) and Beirowski et al. (BMC Neuroscience 2005) CC BY 2.0 confocal microscopy of Wallerian degeneration in peripheral nerve (`nerve-damage`, replacing the stylised drawing) – real degeneration biology, not a cartoon. **Version 2.0** adds two interactive anatomy explorers (`/anatomy`, `/anatomy/nerves`), an
 > interactive "A day living with Ramsay Hunt syndrome" (`/day-in-life`), a stage-by-stage
 > recovery timeline (`/recovery`), illustrated entry points on the redesigned homepage, and
 > figures wired into knowledge and symptom topics. **Version 2.1** replaces the hand-drawn

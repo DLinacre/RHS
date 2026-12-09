@@ -32,7 +32,7 @@ describe('illustration registry', () => {
   });
 
   it('image-backed figures render a local <img> with meaningful alt and a licence credit', () => {
-    for (const id of ['ear-anatomy', 'nerve-path', 'hearing-pathway', 'balance-system'] as const) {
+    for (const id of ['ear-anatomy', 'nerve-path', 'hearing-pathway', 'balance-system', 'facial-movement', 'nerve-damage', 'ramsay-hunt-signs'] as const) {
       const { container, unmount } = render(<Illustration id={id} />);
       const img = container.querySelector('img');
       expect(img, `figure ${id} should render an img`).toBeTruthy();

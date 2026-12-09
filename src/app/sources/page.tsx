@@ -103,6 +103,8 @@ export default function SourcesPage() {
           Anatomical and clinical imagery on this site is either (a) original artwork created for
           this project, or (b) reproduced below under the licence stated, stored locally on this
           site (nothing is hotlinked; your visit is not shared with third-party image hosts).
+          Some assets are resized or re-encoded for web delivery; no other changes are made, and
+          every credit links to the source where the licence can be checked.
         </p>
         <ul className="source-list content">
           {ALL_IMAGE_CREDITS.map((c) => (

@@ -7,11 +7,17 @@
 > placeholder figures with properly licensed medical illustrations where reliable ones exist
 > (Blausen Medical 2014 – free use with attribution; OpenStax Biology 2e – CC BY 4.0; Gray's
 > Anatomy 1918 – public domain; Patrick J. Lynch / Yale – CC BY 2.5; Fred the Oyster –
-> CC BY-SA 3.0). All images are stored locally under `/public/images/medical` (no hotlinking),
-> carry meaningful alt text and a visible credit under each figure, and are catalogued on
-> `/sources`. Interactive SVG explorers remain for the tap-to-explore anatomy experiences, now
-> accompanied by real reference plates on `/anatomy` and `/anatomy/nerves`; figures state
-> whether they are simplified or detailed anatomy.
+> CC BY-SA 3.0; Worme et al. 2013 – CC BY 2.0). All images are stored locally under
+> `/public/images/medical` (no hotlinking), carry meaningful alt text and a visible credit
+> under each figure, and are catalogued on `/sources`. Interactive SVG explorers remain for
+> the tap-to-explore anatomy experiences, now accompanied by real reference plates on
+> `/anatomy` and `/anatomy/nerves`; figures state whether they are simplified or detailed
+> anatomy. **Version 2.2** adds *Focus view* – a low-stimulation article mode (hides figures
+> and related links, enlarges prose, keeps sources and urgent-care information visible) for
+> very tired days, persisted locally on the device; precaches the medical illustrations so
+> figures work offline; and adds a GitHub Actions CI workflow that runs typecheck, tests,
+> build and the internal-link check on every push and pull request, plus `npm run verify` to
+> run the same suite locally.
 
 An accessible, interactive patient-support website and installable **Progressive Web App (PWA)** for people affected by **Ramsay Hunt Syndrome (RHS)** — and for the families, carers and healthcare supporters around them.
 

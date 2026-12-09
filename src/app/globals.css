@@ -1257,8 +1257,6 @@ table.data tr:last-child td {
   stroke: var(--focus) !important;
   stroke-width: 3 !important;
 }
-.ill-shape--rhs-on.ill-rhs-highlight path, .ill-shape--rhs-on.ill-rhs-highlight ellipse,
-.ill-shape--rhs-on.ill-rhs-highlight circle { stroke: var(--danger); stroke-width: 3.2; }
 
 @media (prefers-reduced-motion: reduce) {
   .ill-wave-bar { animation: none; }
@@ -1403,4 +1401,46 @@ html[data-theme='dark'] .ill-click:focus-visible ellipse { stroke: var(--focus);
 @media print {
   .figure, .ill { break-inside: avoid; }
   .anatomy-toolbar, .day-tabs, .tl-rail { display: none !important; }
+}
+
+/* Focus view (fatigue-friendly reading): calms the article, enlarges prose,
+   and keeps safety signposting (sources, urgent notes) fully visible. */
+.reader__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.focus-toggle {
+  font: inherit;
+  font-size: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm, 8px);
+  background: var(--surface, #ffffff);
+  color: var(--text, #16324a);
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+.focus-toggle[aria-pressed='true'] {
+  border-color: var(--primary, #1f6f8b);
+  color: var(--primary, #1f6f8b);
+  font-weight: 600;
+}
+.focus-toggle:hover { border-color: var(--primary, #1f6f8b); }
+.focus-toggle:focus-visible {
+  outline: 3px solid var(--focus, #1f6f8b);
+  outline-offset: 2px;
+}
+.reader-focus {
+  font-size: 1.075rem;
+  line-height: 1.75;
+}
+.reader-focus .content > *,
+.reader-focus p,
+.reader-focus li {
+  max-width: 46rem;
+}
+@media print {
+  .reader-focus { font-size: 1rem; line-height: 1.4; }
 }

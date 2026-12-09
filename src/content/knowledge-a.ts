@@ -9,7 +9,7 @@ const R = '2026-12-09';
 export const KNOWLEDGE_A: Topic[] = [
   {
     slug: 'what-is-ramsay-hunt-syndrome',
-    figure: 'ear-anatomy',
+    figure: 'ramsay-hunt-signs',
     title: 'What is Ramsay Hunt syndrome?',
     summary:
       'A rare complication of the chickenpox virus reactivating near the facial nerve, causing ear pain, blisters and facial weakness on one side.',
@@ -405,7 +405,7 @@ export const KNOWLEDGE_A: Topic[] = [
   },
   {
     slug: 'early-signs',
-    figure: 'ear-anatomy',
+    figure: 'ramsay-hunt-signs',
     title: 'Early symptoms and what to look for',
     summary:
       'Ear pain and blisters, sudden facial weakness, hearing changes, dizziness and taste disturbance are the classic early signs.',

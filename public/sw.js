@@ -6,10 +6,12 @@
  *  - Visited pages are cached at runtime (stale-while-revalidate), so any
  *    page you have opened before remains readable offline.
  *  - Hashed Next.js assets are cache-first (immutable).
+ *  - Licensed medical illustrations are precached and images are
+ *    stale-while-revalidate, so figures survive offline use.
  *  - Personal tool data lives in localStorage and is never cached here.
  */
 
-const VERSION = 'rhs-v3';
+const VERSION = 'rhs-v4';
 const PRECACHE = [
   '/',
   '/urgent',
@@ -24,7 +26,22 @@ const PRECACHE = [
   '/anatomy/nerves',
   '/day-in-life',
   '/recovery',
+  '/sources',
+  '/disclaimer',
+  '/privacy',
+  '/accessibility',
   '/manifest.webmanifest',
+  // Licensed medical illustrations (see /sources) – precached so figures
+  // remain visible offline.
+  '/images/medical/middle-ear-blausen.jpg',
+  '/images/medical/inner-ear-blausen.jpg',
+  '/images/medical/cochlea-openstax.jpg',
+  '/images/medical/vestibular-labyrinth-openstax.jpg',
+  '/images/medical/gray923-cochlea-vestibule.jpg',
+  '/images/medical/gray788-facial-nerve.png',
+  '/images/medical/cn7-lynch.png',
+  '/images/medical/cochlea-crosssection.png',
+  '/images/medical/ramsay-hunt-signs.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -91,7 +108,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Other same-origin GET (images, manifest, icons): stale-while-revalidate.
-  if (url.pathname.startsWith('/icons/') || url.pathname === '/manifest.webmanifest') {
+  if (url.pathname.startsWith('/icons/') || url.pathname.startsWith('/images/') || url.pathname === '/manifest.webmanifest') {
     event.respondWith(
       caches.match(request).then((cached) => {
         const network = fetch(request)

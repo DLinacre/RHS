@@ -1,74 +1,10 @@
 /**
- * Static educational SVG illustrations used inside topic pages. Each is an
- * original, simplified drawing – not to scale, labelled as such. All are
- * decorative-but-labelled figures (role="img") with full text explanations
- * adjacent to them.
+ * Remaining original SVG schematics, used only where no properly licensed
+ * anatomical illustration exists (tinnitus, illustrative audiogram, facial
+ * movement teaching drawing, eye closure, synkinesis, nerve healing).
+ * Each is labelled as an original, simplified drawing – not to scale –
+ * with the full explanation beside it in the figure caption.
  */
-import { EarAnatomySvg } from './EarAnatomySvg';
-import { NervePathSvg } from './NervePathSvg';
-
-export function HearingPathwaySvg() {
-  const steps = [
-    { label: 'Sound', sub: 'vibrations in the air' },
-    { label: 'Outer ear', sub: 'pinna + canal' },
-    { label: 'Eardrum + bones', sub: 'malleus · incus · stapes' },
-    { label: 'Cochlea', sub: 'hair cells → signals' },
-    { label: 'Brain', sub: 'you hear' },
-  ];
-  return (
-    <svg viewBox="0 0 520 190" className="ill ill--pathway" role="img"
-      aria-label="How sound becomes hearing: vibrations travel from the air, through the outer ear, the eardrum and the three middle-ear bones, into the cochlea, where hair cells convert them into electrical signals carried by the hearing nerve to the brain.">
-      {steps.map((s, i) => {
-        const x = 12 + i * 104;
-        return (
-          <g key={s.label}>
-            <rect className="ill-step" x={x} y="36" width="86" height="78" rx="12" />
-            <text x={x + 43} y="72" className="ill-step-title" textAnchor="middle">{s.label}</text>
-            <text x={x + 43} y="96" className="ill-step-sub" textAnchor="middle">{s.sub}</text>
-            {i < steps.length - 1 && (
-              <path className="ill-arrow" d={`M${x + 88} 75 h14`} markerEnd="url(#illArrow)" />
-            )}
-          </g>
-        );
-      })}
-      <defs>
-        <marker id="illArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-          <path d="M0 0 L10 5 L0 10 z" className="ill-arrow-head" />
-        </marker>
-      </defs>
-      <text x="260" y="160" className="ill-foot" textAnchor="middle">Simplified – actual anatomy is far more detailed</text>
-    </svg>
-  );
-}
-
-export function BalanceSystemSvg() {
-  return (
-    <svg viewBox="0 0 520 250" className="ill ill--balance" role="img"
-      aria-label="The balance system: the semicircular canals sense rotation, the utricle and saccule sense straight-line movement and gravity, and the vestibular nerve carries both signals to the brainstem, which coordinates your eyes and posture.">
-      {/* canals */}
-      <path className="ill-fill-inner" d="M70 34c8-26 52-28 66 0 10 22-10 40-34 40-22 0-40-14-32-40Z" />
-      <path className="ill-fill-inner" d="M88 108c-24 10-30 52-4 64 22 10 44-10 46-34-16-4-26-18-42-30Z" />
-      <path className="ill-fill-inner" d="M160 116c18 22 10 60-16 68-22 6-40-18-34-40 14-8 34-16 50-28Z" />
-      <text x="40" y="24" className="ill-tag">rotation sensors</text>
-      {/* otoliths */}
-      <ellipse className="ill-fill-inner" cx="104" cy="196" rx="34" ry="16" opacity="0.9" />
-      <circle className="ill-fill-dot" cx="96" cy="192" r="3.4" />
-      <circle className="ill-fill-dot" cx="112" cy="200" r="3.4" />
-      <text x="30" y="240" className="ill-tag">gravity + linear motion (utricle, saccule)</text>
-      {/* nerve */}
-      <path className="ill-nerve" d="M180 110 C 260 96 330 100 420 120" />
-      <text x="228" y="88" className="ill-tag">vestibular nerve</text>
-      {/* brain + outputs */}
-      <path className="ill-fill-brain" d="M424 84c30 0 44 24 44 42s-14 44-44 44c-10 0-13-8-12-18l3-24-3-26c-1-10 2-18 12-18Z" />
-      <circle className="ill-fill-bone" cx="480" cy="36" r="14" />
-      <circle className="ill-fill-dot-dark" cx="480" cy="34" r="5" />
-      <text x="440" y="14" className="ill-tag">eyes (VOR)</text>
-      <path className="ill-line" d="M472 50 C 470 62 464 68 452 82" strokeDasharray="5 4" />
-      <text x="398" y="212" className="ill-tag">posture + balance reflexes</text>
-    </svg>
-  );
-}
-
 export function TinnitusWave() {
   const bars = [18, 30, 46, 62, 84, 96, 110, 96, 84, 62, 46, 30, 18, 30, 46, 62, 84, 100, 112, 100, 84, 62, 46, 30, 18];
   return (
@@ -201,10 +137,6 @@ export function NerveDamageSvg() {
 }
 
 export const ILLUSTRATIONS = {
-  'ear-anatomy': EarAnatomySvg,
-  'nerve-path': NervePathSvg,
-  'hearing-pathway': HearingPathwaySvg,
-  'balance-system': BalanceSystemSvg,
   tinnitus: TinnitusWave,
   'hearing-loss': HearingLossChart,
   'facial-movement': FacialMovementSvg,

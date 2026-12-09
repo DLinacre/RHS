@@ -87,6 +87,16 @@ export const IMAGE_CREDITS = {
     licenseName: 'Creative Commons Attribution 2.5 (CC BY 2.5)',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.5/',
   },
+  ramsayHuntSigns: {
+    src: '/images/medical/ramsay-hunt-signs.png',
+    width: 512,
+    height: 331,
+    author: 'Worme M, Chada R, Lavallee L',
+    sourceLabel: 'Illustration of Ramsay Hunt syndrome type II (auricle vesicles, facial palsy) – Cases Journal, via OpenI',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ramsey_Hunt_Syndrome.png',
+    licenseName: 'Creative Commons Attribution 2.0 (CC BY 2.0)',
+    licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+  },
   cochleaCrosssection: {
     src: '/images/medical/cochlea-crosssection.png',
     width: 960,

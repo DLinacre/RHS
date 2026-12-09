@@ -1,7 +1,7 @@
 /**
  * Remaining original SVG schematics, used only where no properly licensed
- * anatomical illustration exists (tinnitus, illustrative audiogram, facial
- * movement teaching drawing, eye closure, synkinesis, nerve healing).
+ * anatomical illustration exists (tinnitus waveform, illustrative audiogram,
+ * eye-closure teaching drawing, synkinesis).
  * Each is labelled as an original, simplified drawing – not to scale –
  * with the full explanation beside it in the figure caption.
  */
@@ -44,31 +44,6 @@ export function HearingLossChart() {
       <text x="330" y="40" className="ill-tag ill-tag--normal">— typical hearing</text>
       <text x="330" y="58" className="ill-tag ill-tag--loss">- - illustrative sensorineural loss</text>
       <text x="260" y="252" className="ill-foot" textAnchor="middle">Frequency (Hz) · illustrative only – not a clinical measurement</text>
-    </svg>
-  );
-}
-
-export function FacialMovementSvg() {
-  return (
-    <svg viewBox="0 0 520 300" className="ill ill--face" role="img"
-      aria-label="Simplified front view of a face showing one side moving normally and the other side with weaker movement: a flatter smile and a less-closing eye. A teaching illustration, not a picture of any real person.">
-      {/* face outline */}
-      <ellipse className="ill-fill-soft" cx="260" cy="150" rx="120" ry="135" />
-      {/* centre line */}
-      <line className="ill-midline" x1="260" y1="18" x2="260" y2="282" />
-      {/* eyes */}
-      <path className="ill-line-strong" d="M176 128 h56" />
-      <path className="ill-line-strong" d="M288 128 q28 8 56 0" />
-      <circle className="ill-fill-dot-dark" cx="204" cy="128" r="4" />
-      <circle className="ill-fill-dot-dark" cx="316" cy="130" r="4" />
-      {/* brows */}
-      <path className="ill-line-strong" d="M178 106 q26 -8 52 0" />
-      <path className="ill-line-strong" d="M292 108 q26 2 50 6" />
-      {/* nose + mouth */}
-      <path className="ill-line" d="M252 150 v28 M244 178 h32" />
-      <path className="ill-line-strong" d="M204 232 q30 18 62 8 M268 238 q30 -2 56 -22" />
-      <text x="150" y="296" className="ill-foot" textAnchor="middle">one side: moves normally</text>
-      <text x="370" y="296" className="ill-foot" textAnchor="middle">one side: weaker movement</text>
     </svg>
   );
 }
@@ -116,33 +91,11 @@ export function SynkinesisSvg() {
   );
 }
 
-export function NerveDamageSvg() {
-  return (
-    <svg viewBox="0 0 520 230" className="ill ill--nervedamage" role="img"
-      aria-label="Cross-section of a facial nerve: some fibres are intact, some are damaged, and regrowing fibres sometimes connect to the wrong target – the basis of synkinesis and incomplete recovery.">
-      {/* intact */}
-      <circle className="ill-nerve-outer" cx="110" cy="110" r="78" />
-      {[[-30, -20], [8, -34], [36, -8], [-36, 22], [4, 12], [30, 30], [2, -8], [-8, 40], [40, 28], [-24, -44]].map(([dx, dy], i) => (
-        <circle key={i} className="ill-fiber" cx={110 + dx} cy={110 + dy} r="9.5" />
-      ))}
-      <text x="110" y="222" className="ill-foot" textAnchor="middle">Intact fibres signal cleanly</text>
-      {/* damaged */}
-      <circle className="ill-nerve-outer ill-nerve-outer--damaged" cx="310" cy="110" r="78" />
-      {[[-30, -20, 'ok'], [8, -34, 'bad'], [36, -8, 'ok'], [-36, 22, 'bad'], [4, 12, 'bad'], [30, 30, 'ok'], [2, -8, 'ok'], [-8, 40, 'bad'], [40, 28, 'ok'], [-24, -44, 'ok']].map(([dx, dy, s], i) => (
-        <circle key={i} className={s === 'ok' ? 'ill-fiber' : 'ill-fiber--damaged'} cx={Number(310) + Number(dx)} cy={110 + Number(dy)} r="9.5" />
-      ))}
-      <text x="310" y="222" className="ill-foot" textAnchor="middle">Injured / mis-wired fibres signal weakly or wrongly</text>
-    </svg>
-  );
-}
-
 export const ILLUSTRATIONS = {
   tinnitus: TinnitusWave,
   'hearing-loss': HearingLossChart,
-  'facial-movement': FacialMovementSvg,
   'eye-closure': EyeClosureSvg,
   synkinesis: SynkinesisSvg,
-  'nerve-damage': NerveDamageSvg,
 } as const;
 
 export type IllustrationKey = keyof typeof ILLUSTRATIONS;

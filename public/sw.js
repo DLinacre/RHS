@@ -11,7 +11,7 @@
  *  - Personal tool data lives in localStorage and is never cached here.
  */
 
-const VERSION = 'rhs-v5';
+const VERSION = 'rhs-v6';
 const PRECACHE = [
   '/',
   '/urgent',
@@ -43,6 +43,8 @@ const PRECACHE = [
   '/images/medical/cn7-lynch.png',
   '/images/medical/cochlea-crosssection.png',
   '/images/medical/ramsay-hunt-signs.png',
+  '/images/medical/bells-palsy-diagram.jpg',
+  '/images/medical/wallerian-degeneration-pns.jpg',
 ];
 
 self.addEventListener('install', (event) => {

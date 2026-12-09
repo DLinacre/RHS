@@ -72,10 +72,14 @@ const FIGURE_META: Record<IllustrationId, FigureMeta> = {
     kind: 'simplified',
   },
   'facial-movement': {
-    title: 'Two sides of a face, moving differently',
+    title: "One side of the face, moving differently",
     caption:
-      'Facial nerve weakness usually affects one side: forehead, eye closure, nasolabial fold and mouth move less. A teaching drawing – real faces vary and recovery differs person to person.',
-    kind: 'simplified',
+      "Patrick J. Lynch's medical illustration of one-sided facial (Bell's) palsy: the drooping forehead, widened eye and pulled-down corner of the mouth on one side – the same lower-motor-neuron pattern Ramsay Hunt syndrome produces. A generic drawing, not a photo of any patient; real faces and recovery vary.",
+    kind: 'detailed',
+    image: {
+      creditId: 'bellsPalsyLynch',
+      alt: 'Medical illustration of a man’s face with one-sided facial paralysis: on the affected side the forehead creases are smooth, the eye is widened and does not close properly, and the corner of the mouth is drawn downwards and droops when smiling.',
+    },
   },
   'eye-closure': {
     title: 'When the eye cannot fully close',
@@ -102,8 +106,12 @@ const FIGURE_META: Record<IllustrationId, FigureMeta> = {
   'nerve-damage': {
     title: 'Inside a healing nerve',
     caption:
-      'Some fibres survive intact; others are injured and regrow to imperfect targets. This mixed picture is why recovery is partial for some people, and why outcomes cannot be predicted in advance.',
+      'Not a drawing: real confocal microscopy from Beirowski et al. (BMC Neuroscience 2005). YFP-labelled fibres in a rat peripheral nerve fragment along their length over ~40 hours after cut or crush injury – Wallerian degeneration, exactly the “dying back” that follows facial nerve injury in Ramsay Hunt syndrome. Green stripes are nerve fibres; broken dashes are degenerating segments.',
     kind: 'detailed',
+    image: {
+      creditId: 'beirowskiWallerian',
+      alt: 'Eight-panel fluorescence microscopy montage of YFP-labelled nerve fibres in a peripheral nerve at 37, 40, 42 and 44 hours after cut or crush injury. Proximal panels show mostly intact strands; distal panels show progressively fragmented, beaded fibres – visible Wallerian degeneration travelling along individual axons.',
+    },
   },
 };
 

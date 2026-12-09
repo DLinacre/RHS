@@ -39,6 +39,9 @@ export function SiteFooter() {
           <h2>Tools & support</h2>
           <ul>
             <li>
+              <Link href="/support">Get support with RHS</Link>
+            </li>
+            <li>
               <Link href="/tools/tracker">Symptom tracker</Link>
             </li>
             <li>

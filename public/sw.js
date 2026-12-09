@@ -11,7 +11,7 @@
  *  - Personal tool data lives in localStorage and is never cached here.
  */
 
-const VERSION = 'rhs-v4';
+const VERSION = 'rhs-v5';
 const PRECACHE = [
   '/',
   '/urgent',
@@ -27,6 +27,7 @@ const PRECACHE = [
   '/day-in-life',
   '/recovery',
   '/sources',
+  '/support',
   '/disclaimer',
   '/privacy',
   '/accessibility',

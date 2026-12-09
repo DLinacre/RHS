@@ -175,6 +175,7 @@ export const SEARCH_INDEX: SearchDoc[] = [
   makeDoc('Living with long-term symptoms', '/living', 'page', 'Practical guides for life after the acute illness.', ['living', 'long term', 'practical']),
   makeDoc('UK benefits and disability support', '/benefits', 'page', 'PIP, Universal Credit, assessments and workplace rights.', ['benefits', 'pip', 'universal credit', 'money']),
   makeDoc('Family, carers and children', '/family', 'page', 'Supporting someone with Ramsay Hunt syndrome.', ['family', 'carer', 'children', 'friends']),
+  makeDoc('Get support with Ramsay Hunt syndrome', '/support', 'page', 'Crisis lines, Facial Palsy UK, RNID, Tinnitus UK, Changing Faces, work and money rights, carer support and local services.', ['support', 'help', 'helpline', 'charity', 'crisis', 'samaritans', 'facial palsy uk', 'rnid', 'tinnitus uk', 'changing faces', 'carers', 'money worries', 'not coping']),
   makeDoc('When to get urgent medical help', '/urgent', 'page', URGENT.summary, URGENT.keywords),
   makeDoc('Personal health tools', '/tools', 'page', 'Symptom tracker, reports and appointment preparation.', ['tools', 'tracker', 'reports', 'appointment']),
   makeDoc('Interactive ear explorer', '/anatomy', 'page', 'Explore the outer, middle and inner ear – with simple and detailed explanations.', ['anatomy', 'ear', 'explore', 'diagram', 'interactive ear anatomy']),

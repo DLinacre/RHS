@@ -180,7 +180,7 @@ export default function HomePage() {
           <h2 id="learn-heading" className="section-title">
             Learn at your own pace
           </h2>
-          <div className="grid grid-3">
+          <div className="grid grid-4">
             <div className="card">
               <h3 className="card__title">
                 <Link href="/knowledge">Medical knowledge centre</Link>
@@ -197,6 +197,15 @@ export default function HomePage() {
               <p className="card__summary">
                 Practical guides: hearing, tinnitus, balance, fatigue, pain, independence and
                 wellbeing.
+              </p>
+            </div>
+            <div className="card">
+              <h3 className="card__title">
+                <Link href="/support">Get support with RHS</Link>
+              </h3>
+              <p className="card__summary">
+                Facial Palsy UK, RNID, Tinnitus UK, Changing Faces, crisis lines, carers – the
+                humans you can actually ring when this gets too much.
               </p>
             </div>
             <div className="card">
